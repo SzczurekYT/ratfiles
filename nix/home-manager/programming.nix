@@ -215,6 +215,7 @@ in
       plugin = [
         "opencode-wakatime"
       ];
+        lsp = true;
     };
     skills = ./files/programming/skills;
   };
