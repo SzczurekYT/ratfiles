@@ -18,15 +18,6 @@
     userSettings = {
       # We use zsh
       "terminal.external.linuxExec" = "/bin/zsh";
-
-      # We use podman
-      "containers.containerCommand" = "podman";
-      "containers.composeCommand" = "poman compose";
-      "containers.environment" = {
-        DOCKER_HOST = "unix:///run/user/1000/podman/podman.sock";
-      };
-      "dev.containers.dockerPath" = "podman";
-      "dev.containers.dockerComposePath" = "podman-compose";
     };
   };
 }
