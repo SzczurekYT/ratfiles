@@ -212,11 +212,25 @@ in
       autoupdate = false;
       permission = {
         websearch = "allow";
+        external_directory = {
+          "~/.cargo/registry/src/**" = "allow";
+          "~/.cargo/git/checkouts/**" = "allow";
+          "/tmp/**" = "allow";
+        };
       };
       plugin = [
         "opencode-wakatime"
+        "@tarquinen/opencode-dcp@latest"
       ];
-        lsp = true;
+      lsp = true;
+    };
+    tui = {
+      keybinds = {
+        input_buffer_home = "home";
+        input_buffer_end = "end";
+        messages_first = "ctrl+g";
+        messages_last = "ctrl+alt+g";
+      };
     };
     skills = ./files/programming/skills;
   };
