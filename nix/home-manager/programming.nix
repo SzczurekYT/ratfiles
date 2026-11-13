@@ -21,6 +21,7 @@ in
   home.packages = with pkgs; [
     # Tools
     ripgrep
+    gh
 
     # Nix
     nixfmt
