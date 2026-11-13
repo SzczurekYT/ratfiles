@@ -14,6 +14,7 @@ let
     eamodio.gitlens
     mhutchie.git-graph
     github.vscode-pull-request-github
+    github.vscode-github-actions
 
     # Toml
     tamasfe.even-better-toml
