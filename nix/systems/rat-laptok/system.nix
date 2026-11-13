@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, pkgs, pkgsUnstable, ... }:
 {
   boot = {
     extraModulePackages = with config.boot.kernelPackages; [
@@ -16,6 +16,32 @@
       ];
     })
   ];
+
+  users.users.rt = {
+    isNormalUser = true;
+    description = "Rt";
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+      "dialout"
+      "video"
+    ];
+    packages = with pkgs; [
+      kdePackages.kate
+      kdePackages.plasma-keyboard
+      mixing-station
+      zoom-us
+      obs-studio
+      vlc
+      brave
+      qpwgraph
+      alsa-tools
+      alsa-utils
+    ] ++ [
+      pkgsUnstable.bottles
+    ];
+    shell = pkgs.nushell;
+  };
 
   swapDevices = [{
     device = "/var/lib/swapfile";
