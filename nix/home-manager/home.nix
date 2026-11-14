@@ -1,5 +1,6 @@
 {
   pkgs,
+  pkgsUnstable,
   config,
   lib,
   ...
@@ -41,10 +42,11 @@ in
   home.packages = with pkgs; [
     wl-clipboard
     xournalpp
-    anytype
     godotPackages_4_7.godot
     localsend
-  ];
+  ] ++ (with pkgsUnstable; [
+    anytype
+  ]);
 
   home = {
     username = config.currentSystem.username;

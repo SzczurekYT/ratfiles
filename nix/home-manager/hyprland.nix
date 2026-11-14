@@ -8,6 +8,7 @@
         rev = "791a10df2a78e0e8440f844ee2d285c6d7610ed2";
         hash = "sha256-Feibm3mUYnfhjOpng4dTSv+yCvBoEGaubMPk9VxE1nA=";
       };
+      cargoHash = "sha256-NHWKgLvILeXVLyKxfm/uWxb2mwb1wM6Utw9vPlUPYaI=";
     });
   in
   {
