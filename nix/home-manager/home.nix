@@ -61,6 +61,7 @@ in
     enable = true;
     extensions = [
       { id = "nngceckbapebfimnlniiiahkandclblb"; } # Bitwarden
+      { id = "chphlpgkkbolifaimnlloiipkdnihall"; } # OneTab
     ];
   };
 
