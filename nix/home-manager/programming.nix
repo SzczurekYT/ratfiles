@@ -1,4 +1,4 @@
-{ pkgs, lib, ... }:
+{ pkgs, pkgsUnstable, lib, ... }:
 let
   # gclient is a google's git helper
   # needed to build Flutter engine locally
@@ -215,6 +215,7 @@ in
 
   programs.opencode = {
     enable = true;
+    package = pkgsUnstable.opencode;
     settings = {
       autoupdate = false;
       permission = {
