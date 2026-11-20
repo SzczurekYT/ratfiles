@@ -53,6 +53,7 @@ in
       alias = {
         shlog = "!git log --oneline | head -n 15";
         whoami = "!echo \\\"$(git config user.name) <$(git config user.email)>\\\"";
+        next = "!bash -c 'CMIT=$(git log --ancestry-path --format=%H HEAD..$1 | tail -1) && git checkout $CMIT' bash";
       };
       core.editor = "hx";
       credential = lib.genAttrs gclientAddresses (_: {
