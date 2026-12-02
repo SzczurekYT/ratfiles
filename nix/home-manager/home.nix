@@ -44,8 +44,8 @@ in
     xournalpp
     godotPackages_4_7.godot
     localsend
-  ] ++ (with pkgsUnstable; [
     anytype
+  ] ++ (with pkgsUnstable; [
   ]);
 
   home = {

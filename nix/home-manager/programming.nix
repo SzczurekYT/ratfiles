@@ -16,12 +16,6 @@ let
     "https://swiftshader.googlesource.com"
     "https://webrtc.googlesource.com"
   ];
-  vscode = pkgs.vscode.overrideAttrs (old: {
-    postPatch = builtins.replaceStrings
-      [ "resources/app/node_modules/@vscode/ripgrep/bin/rg" ]
-      [ "resources/app/node_modules/@vscode/ripgrep-universal/bin/linux-x64/rg" ]
-      old.postPatch;
-  });
 in
 {
   home.packages = with pkgs; [
@@ -65,7 +59,6 @@ in
 
   programs.vscode = {
     enable = true;
-    package = vscode;
     profiles.default = {
       enableExtensionUpdateCheck = false;
       enableUpdateCheck = false;
