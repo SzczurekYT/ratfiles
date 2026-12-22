@@ -2,6 +2,7 @@
   config,
   lib,
   pkgs,
+  pkgsUnstable,
   ...
 }:
 {
@@ -133,8 +134,8 @@
     nushell
     openfpgaloader
     ffmpeg
-    vlc
-  ];
+    libreoffice
+   ] ++ (with pkgsUnstable; [ vlc pycharm ]);
 
   programs.localsend.enable = true;
 
