@@ -7,11 +7,6 @@
 
   programs.nushell = {
     enable = true;
-    # settings = {
-    #   show_banner = false;
-    #   buffer_editor = "hx";
-    #   extraConfig = builtins.readFile ./files/config.nu;
-    # };
     configFile.source = ./files/config.nu;
     shellAliases = {
       vi = "hx";
@@ -20,6 +15,7 @@
       nano = "hx";
       cat = "bat";
     };
+    loadSessionVariables = true;
   };
 
   programs.starship = {

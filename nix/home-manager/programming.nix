@@ -237,7 +237,7 @@ in
       ];
       lsp = true;
     };
-    tui = {
+    cli = {
       keybinds = {
         input_buffer_home = "home";
         input_buffer_end = "end";
