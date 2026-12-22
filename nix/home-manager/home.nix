@@ -46,6 +46,7 @@ in
     localsend
     anytype
   ] ++ (with pkgsUnstable; [
+    pkgsRocm.blender
   ]);
 
   home = {
