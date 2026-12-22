@@ -214,6 +214,10 @@ in
     };
   };
 
+  programs.zed-editor = {
+    enable = true;
+  };
+
   programs.opencode = {
     enable = true;
     package = pkgsUnstable.opencode;
