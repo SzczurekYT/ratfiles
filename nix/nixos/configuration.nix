@@ -83,6 +83,10 @@
   # Own note: Works without this, but let's make it enabled for sure
   services.libinput.enable = true;
 
+  virtualisation.docker = {
+    enable = true;
+  };
+
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.${config.currentSystem.username} = {
     isNormalUser = true;
@@ -92,6 +96,7 @@
       "wheel"
       "dialout"
       "video"
+      "docker"
     ];
     packages = with pkgs; [
       kdePackages.kate
