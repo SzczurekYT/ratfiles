@@ -46,8 +46,15 @@ in
       advice.skippedCherryPicks = false;
       alias = {
         shlog = "!git log --oneline | head -n 15";
-        whoami = "!echo \\\"$(git config user.name) <$(git config user.email)>\\\"";
-        next = "!bash -c 'CMIT=$(git log --ancestry-path --format=%H HEAD..$1 | tail -1) && git checkout $CMIT' bash";
+        whoami = "!echo \"$(git config user.name) <$(git config user.email)>\"";
+        cnext = "!bash -c 'CMIT=$(git log --ancestry-path --format=%H HEAD..$1 | tail -1) && git checkout $CMIT' bash";
+        cspop = "reset --soft HEAD~";
+        chpop = "reset --hard HEAD~";
+        cam = "commit --amend";
+        brr = "!git reset --hard ";
+        brrr = "reset --hard @{u}";
+        pf = "push --force-with-lease";
+        unstage = "restore --staged";
       };
       core.editor = "hx";
       credential = lib.genAttrs gclientAddresses (_: {
