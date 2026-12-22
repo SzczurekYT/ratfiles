@@ -132,7 +132,7 @@ in
           "editor.defaultFormatter" = "denoland.vscode-deno";
         };
         ## Python
-        "python.analysis.typeCheckingMode" = "off";
+        "python.analysis.typeCheckingMode" = "standard";
         ## Dart
         "[dart]" = {
           "editor.formatOnSave" = true;
