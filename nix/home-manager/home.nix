@@ -63,6 +63,7 @@ in
     extensions = [
       { id = "nngceckbapebfimnlniiiahkandclblb"; } # Bitwarden
       { id = "chphlpgkkbolifaimnlloiipkdnihall"; } # OneTab
+      { id = "eimadpbcbfnmbkopoojfekhnkhdbieeh"; } # Dark Reader
     ];
   };
 
