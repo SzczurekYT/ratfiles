@@ -22,6 +22,7 @@ in
     # Tools
     ripgrep
     gh
+    git-absorb
 
     # Nix
     nixfmt
