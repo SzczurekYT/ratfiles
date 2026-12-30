@@ -5,6 +5,10 @@
     bat-extras.batdiff
   ];
 
+  home.sessionPath = [
+    "$HOME/.cargo/bin"
+  ];
+
   programs.nushell = {
     enable = true;
     configFile.source = ./files/config.nu;
