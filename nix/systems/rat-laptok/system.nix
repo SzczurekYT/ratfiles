@@ -29,7 +29,6 @@
     packages = with pkgs; [
       kdePackages.kate
       kdePackages.plasma-keyboard
-      mixing-station
       zoom-us
       obs-studio
       vlc
@@ -37,9 +36,10 @@
       qpwgraph
       alsa-tools
       alsa-utils
-    ] ++ [
-      pkgsUnstable.bottles
-    ];
+      bottles
+    ] ++ (with pkgsUnstable; [
+      mixing-station
+    ]);
     shell = pkgs.nushell;
   };
 
@@ -51,4 +51,6 @@
   hardware.sensor.iio.enable = true;
   hardware.bluetooth.enable = true;
   hardware.amd-npu.enable = true;
+
+  services.fprintd.enable = true;
 }
